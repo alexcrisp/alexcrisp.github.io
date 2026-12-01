@@ -1,0 +1,12 @@
+---
+title: "Aplicativos"
+listing:
+  id: lista-apps              # nome usado no custom.scss
+  contents: apps-pt.yml       # a lista de aplicativos fica neste arquivo
+  type: default
+  fields: [title, description, categories]
+  categories: true
+  sort: false
+---
+
+Aplicativos interativos para aprender estatística na prática. Clique no título para abrir.

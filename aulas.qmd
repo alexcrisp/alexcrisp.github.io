@@ -1,0 +1,12 @@
+---
+title: "Aulas"
+listing:
+  id: lista-aulas            # nome usado no custom.scss
+  contents: aulas-pt.yml      # a lista de aulas fica neste arquivo
+  type: default               # default (lista), grid (cartões) ou table (tabela)
+  fields: [title, description, categories]
+  categories: true            # filtro por tema na lateral
+  sort: false                 # mantém a ordem do arquivo
+---
+
+Slides das minhas aulas. Clique no título para abrir a apresentação.

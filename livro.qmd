@@ -1,0 +1,9 @@
+---
+title: "Livro"
+---
+
+::: {.callout-note appearance="simple" icon=false}
+## <i class="bi bi-cone-striped"></i> Página em construção
+
+Em breve, informações sobre o livro: resumo, sumário e material complementar.
+:::

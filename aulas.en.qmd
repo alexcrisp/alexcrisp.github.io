@@ -1,0 +1,12 @@
+---
+title: "Teaching"
+listing:
+  id: lista-aulas            # nome usado no custom.scss
+  contents: aulas-en.yml
+  type: default
+  fields: [title, description, categories]
+  categories: true
+  sort: false
+---
+
+Slides from my lectures. Click a title to open the presentation.

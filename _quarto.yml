@@ -1,0 +1,61 @@
+project:
+  type: website
+
+profile:
+  default: pt        # sem perfil indicado, usa o _quarto-pt.yml (menu em português)
+
+website:
+  site-url: https://alexcrisp.github.io   
+  title: "Alex Crisp"
+  description: "Pesquisador em epidemiologia da atividade física, nutrição e saúde. Aulas, materiais de estatística em R, publicações e blog."
+  # Redes sociais: os mesmos links também vão na página Sobre (index.qmd)
+  page-footer:
+    # left e right (textos) ficam em _quarto-pt.yml e _quarto-en.yml
+    center:
+      - href: mailto:alexhcrisp@gmail.com
+        icon: envelope
+        aria-label: E-mail
+      - href: https://github.com/alexcrisp
+        icon: github
+        aria-label: GitHub
+      - href: https://bsky.app/profile/alexcrisp.bsky.social
+        text: '<i class="fa-brands fa-bluesky"></i>'
+        aria-label: Bluesky
+      - href: https://x.com/ahcrisp1
+        icon: twitter-x
+        aria-label: X
+      - href: https://orcid.org/0000-0003-4683-9576
+        text: '<i class="ai ai-orcid"></i>'
+        aria-label: ORCID
+      - href: http://lattes.cnpq.br/1187580727139009
+        text: '<i class="ai ai-lattes"></i>'
+        aria-label: Lattes
+      - href: https://scholar.google.com/citations?user=-sDpLp0AAAAJ
+        text: '<i class="ai ai-google-scholar"></i>'
+        aria-label: Google Scholar
+      - href: https://www.researchgate.net/profile/Alex-Crisp
+        text: '<i class="ai ai-researchgate"></i>'
+        aria-label: ResearchGate
+      # RSS: reativar quando o blog tiver posts (etapa 4)
+      # - href: blog.xml
+      #   icon: rss
+      #   aria-label: RSS
+
+format:
+  html:
+    theme:
+      light: [minty, custom.scss]              # modo claro: paleta "fundo sálvia"
+      dark: [darkly, custom-dark.scss]         # modo escuro: paleta "musgo escuro"
+    respect-user-color-scheme: true            # abre no modo do computador do visitante
+    include-in-header: _includes/icons.html    # ícones de Bluesky, ORCID, Lattes, Scholar e ResearchGate
+    toc: false
+
+babelquarto:
+  languagelinks: navbar
+  languagecodes:
+  - name: en
+    text: "English"
+  - name: pt
+    text: "Português"
+  mainlanguage: 'pt'
+  languages: ['en']

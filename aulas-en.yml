@@ -1,0 +1,11 @@
+# Lecture list (English). To add a lecture, copy a block starting at "- title:".
+
+- title: "Sample Size, Effect Size, and Magnitude of Effect"
+  description: "How to plan sample size and interpret effect size and the magnitude of an effect."
+  path: https://rpubs.com/alexhcrisp/sample_size
+  categories: [Statistics, Study design]
+
+- title: "Introduction to CoDA in Time-Use Studies"
+  description: "Why time spent sleeping, sedentary and physically active forms a composition, and how to analyse it."
+  path: https://rpubs.com/alexhcrisp/CoDA_Intro
+  categories: [CoDA, Physical activity, Time use]

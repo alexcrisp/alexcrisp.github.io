@@ -1,0 +1,50 @@
+---
+title: "Alex Crisp"
+subtitle: "Pesquisador em epidemiologia da atividade física, nutrição e saúde"
+image: images/foto.jpeg            # foto da página e do compartilhamento
+
+about:
+  template: trestles               # opções: jolla, trestles, solana, marquee, broadside
+  image-shape: round               # round, rounded ou rectangle
+  image-width: 14em                # tamanho da foto
+  links:                           # botões abaixo da foto
+    - icon: envelope
+      text: E-mail
+      href: mailto:alexhcrisp@gmail.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/alexcrisp
+    - text: '<i class="fa-brands fa-bluesky"></i> Bluesky'
+      href: https://bsky.app/profile/alexcrisp.bsky.social
+    - icon: twitter-x
+      text: X
+      href: https://x.com/ahcrisp1
+    - text: '<i class="ai ai-orcid"></i> ORCID'
+      href: https://orcid.org/0000-0003-4683-9576
+    - text: '<i class="ai ai-lattes"></i> Lattes'
+      href: http://lattes.cnpq.br/1187580727139009
+    - text: '<i class="ai ai-google-scholar"></i> Google Scholar'
+      href: https://scholar.google.com/citations?user=-sDpLp0AAAAJ
+    - text: '<i class="ai ai-researchgate"></i> ResearchGate'
+      href: https://www.researchgate.net/profile/Alex-Crisp
+---
+
+Sou pesquisador nas áreas de atividade física, ciências da reabilitação, nutrição e saúde pública.
+
+Meus interesses de pesquisa envolvem análise de dados composicionais, ambiente para a prática de atividade física e análise de inquéritos com amostragem complexa.
+
+Este site reúne aulas, materiais didáticos e textos sobre ciência para divulgar meu trabalho como pesquisador.
+
+## Interesses
+
+- Epidemiologia da atividade física
+- Nutrição e saúde
+- Ciências da Reabilitação
+- Estatística aplicada com R
+
+## Formação
+
+- Pós-doutorado no Physical Activity and Women's Health Lab da University of Iowa (EUA), com atuação na coorte Pregnancy 24/7, financiada pelos National Institutes of Health (NIH)
+- Doutorado em Alimentos e Nutrição (UNESP)
+- Mestrado em Educação Física (UNIMEP) 
+

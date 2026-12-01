@@ -1,0 +1,49 @@
+---
+title: "Alex Crisp"
+subtitle: "Researcher in physical activity epidemiology, nutrition and health"
+image: images/foto.jpeg            # foto da página e do compartilhamento
+
+about:
+  template: trestles               # opções: jolla, trestles, solana, marquee, broadside
+  image-shape: round               # round, rounded ou rectangle
+  image-width: 14em                # tamanho da foto
+  links:                           # botões abaixo da foto
+    - icon: envelope
+      text: E-mail
+      href: mailto:alexhcrisp@gmail.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/alexcrisp
+    - text: '<i class="fa-brands fa-bluesky"></i> Bluesky'
+      href: https://bsky.app/profile/alexcrisp.bsky.social
+    - icon: twitter-x
+      text: X
+      href: https://x.com/ahcrisp1
+    - text: '<i class="ai ai-orcid"></i> ORCID'
+      href: https://orcid.org/0000-0003-4683-9576
+    - text: '<i class="ai ai-lattes"></i> Lattes'
+      href: http://lattes.cnpq.br/1187580727139009
+    - text: '<i class="ai ai-google-scholar"></i> Google Scholar'
+      href: https://scholar.google.com/citations?user=-sDpLp0AAAAJ
+    - text: '<i class="ai ai-researchgate"></i> ResearchGate'
+      href: https://www.researchgate.net/profile/Alex-Crisp
+---
+
+I am a researcher in physical activity, rehabilitation sciences, nutrition and public health.
+
+My research interests include compositional data analysis, environments for physical activity, and the analysis of surveys with complex sampling designs.
+
+This site brings together courses, teaching materials and writing about science to share my work as a researcher.
+
+## Interests
+
+- Physical activity epidemiology
+- Nutrition and health
+- Rehabilitation sciences
+- Applied statistics with R
+
+## Education
+
+- Postdoctoral fellowship at the Physical Activity and Women's Health Lab, University of Iowa (USA), working on the NIH-funded Pregnancy 24/7 cohort
+- PhD in Food and Nutrition (UNESP)
+- MSc in Physical Education (UNIMEP)

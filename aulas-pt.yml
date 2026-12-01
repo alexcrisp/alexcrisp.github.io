@@ -1,0 +1,12 @@
+# Lista de aulas (português). Para incluir uma aula nova, copie um bloco
+# começando em "- title:" e troque os campos.
+
+- title: "Tamanho amostral, tamanho de efeito e magnitude do efeito"
+  description: "Como planejar o tamanho da amostra e interpretar o tamanho e a magnitude do efeito. Slides em inglês."
+  path: https://rpubs.com/alexhcrisp/sample_size
+  categories: [Estatística, Planejamento de estudos]
+
+- title: "Introdução à análise de dados composicionais (CoDA) em estudos de uso do tempo"
+  description: "Por que o tempo em sono, sedentarismo e atividade física forma uma composição e como analisá-la. Slides em inglês."
+  path: https://rpubs.com/alexhcrisp/CoDA_Intro
+  categories: [CoDA, Atividade física, Uso do tempo]

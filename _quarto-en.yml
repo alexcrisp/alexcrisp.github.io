@@ -1,0 +1,22 @@
+# Perfil INGLÊS: configurações que valem só para a versão em inglês
+lang: en
+
+website:
+  page-footer:
+    left: "© 2026 Alex Crisp"
+    right: "Made with [Quarto](https://quarto.org){target=_blank}"
+  description: "Researcher in physical activity epidemiology, nutrition and health. Courses, R statistics materials, publications and blog."
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: aulas.qmd
+        text: Teaching
+      - href: apps.qmd
+        text: Apps
+      - href: blog.qmd
+        text: Blog
+      - href: livro.qmd
+        text: Book
+      - href: cv.qmd
+        text: CV

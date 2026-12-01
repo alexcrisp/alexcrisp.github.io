@@ -1,0 +1,108 @@
+/*-- scss:defaults --*/
+
+// =============================================================
+// custom-dark.scss: o visual do MODO ESCURO
+// -------------------------------------------------------------
+// Mesma estrutura do custom.scss, com a paleta "musgo escuro".
+// A base é o tema darkly; aqui por cima vêm as suas cores.
+// =============================================================
+
+// Mesmas fontes do modo claro (o darkly usaria a fonte Lato)
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap");
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family:   "Montserrat", $font-family-sans-serif;
+
+
+// 1. PALETA "MUSGO ESCURO" -------------------------------------
+
+$musgo-fundo:  #2F3A2B;   // fundo da página
+$musgo-caixa:  #3A4735;   // fundo de caixas e blocos de código
+$linha:        #4A5844;   // bordas e linhas divisórias
+$creme:        #ECEAE1;   // texto principal
+$creme-suave:  #C4C8BA;   // texto secundário (datas, subtítulos)
+$musgo-claro:  #B5C49A;   // destaque: links, botões, menu ativo
+
+
+// 2. CORES BASE ------------------------------------------------
+
+$body-bg:          $musgo-fundo;
+$body-color:       $creme;
+$primary:          $musgo-claro;
+$link-color:       $musgo-claro;
+$link-hover-color: lighten($musgo-claro, 10%);
+$border-color:     $linha;
+$text-muted:       $creme-suave;
+$headings-color:   $creme;
+
+
+// 3. MENU (NAVBAR) E RODAPÉ -------------------------------------
+
+$navbar-bg: $musgo-fundo;
+$navbar-fg: $creme;
+$navbar-hl: $musgo-claro;
+
+$footer-bg: $musgo-fundo;
+$footer-fg: $creme-suave;
+
+
+// 4. CÓDIGO R --------------------------------------------------
+
+$code-bg:    $musgo-caixa;
+$code-color: $creme;
+
+
+// Caixas de destaque (callouts) na cor do site
+$callout-color-note: $musgo-claro;
+
+
+// 5. FORMAS ----------------------------------------------------
+
+$enable-shadows: false;
+$border-radius:  4px;
+
+
+/*-- scss:rules --*/
+
+.navbar {
+  border-bottom: 1px solid $linha;
+}
+
+// Botão de idioma do babelquarto
+.babelquarto-languages-button {
+  background-color: $musgo-caixa !important;
+  border-color: $linha !important;
+  color: $creme !important;
+}
+
+// Botões da página Sobre
+.about-link {
+  color: $musgo-claro !important;
+  border-color: $musgo-claro !important;
+  &:hover {
+    background-color: $musgo-claro;
+    color: $musgo-fundo !important;
+  }
+}
+
+.nav-footer {
+  border-top: 1px solid $linha;
+  .nav-footer-center .nav-link {
+    font-size: 1.1rem;
+    padding: 0 0.4rem;
+  }
+  a:hover { color: $musgo-claro; }
+}
+
+div.sourceCode, pre {
+  border: 1px solid $linha;
+}
+
+::selection {
+  background: rgba($musgo-claro, 0.3);
+}
+
+// Listas de Aulas e Apps (sem data nem imagem): usam a largura toda
+#listing-lista-aulas .quarto-post .metadata,
+#listing-lista-apps .quarto-post .metadata {
+  display: none;
+}

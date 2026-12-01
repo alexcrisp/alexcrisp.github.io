@@ -1,0 +1,12 @@
+---
+title: "Apps"
+listing:
+  id: lista-apps
+  contents: apps-en.yml
+  type: default
+  fields: [title, description, categories]
+  categories: true
+  sort: false
+---
+
+Interactive apps for learning statistics hands-on. Click a title to open it.

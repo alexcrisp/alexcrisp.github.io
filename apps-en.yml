@@ -1,0 +1,6 @@
+# Teaching apps (English). To add an app, copy a block starting at "- title:".
+
+- title: "Statistical Power Simulator"
+  description: "Explore how α, β, sample size, and effect size interact. Interactive Shiny app."
+  path: https://alexcrisp.shinyapps.io/PowerSim/
+  categories: [Statistics, Statistical power, Shiny]

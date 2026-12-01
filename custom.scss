@@ -1,0 +1,104 @@
+/*-- scss:defaults --*/
+
+// =============================================================
+// custom.scss: o visual do site
+// -------------------------------------------------------------
+// Este arquivo tem duas seções obrigatórias:
+//   scss:defaults  -> variáveis (cores, fontes, tamanhos)
+//   scss:rules     -> regras CSS para ajustes finos
+// Variáveis começam com $ e podem ser reaproveitadas.
+// =============================================================
+
+
+// 1. PALETA "FUNDO SÁLVIA" ------------------------------------
+// Troque os códigos aqui para ajustar o site inteiro.
+
+$salvia:        #E9ECE3;   // fundo da página
+$salvia-escura: #DDE2D4;   // fundo de caixas e blocos de código
+$linha:         #D3D8C8;   // bordas e linhas divisórias
+$musgo-texto:   #26301F;   // texto principal (verde quase preto)
+$musgo-suave:   #56604D;   // texto secundário (datas, subtítulos)
+$musgo:         #4A5D3A;   // destaque: links, botões, menu ativo
+
+
+// 2. CORES BASE ------------------------------------------------
+// Estes nomes são do Bootstrap, que o Quarto usa por baixo.
+
+$body-bg:          $salvia;
+$body-color:       $musgo-texto;
+$primary:          $musgo;
+$link-color:       $musgo;
+$link-hover-color: darken($musgo, 10%);
+$border-color:     $linha;
+$text-muted:       $musgo-suave;
+$headings-color:   $musgo-texto;
+
+
+// 3. MENU (NAVBAR) E RODAPÉ -------------------------------------
+
+$navbar-bg: $salvia;        // mesmo tom do fundo, visual limpo
+$navbar-fg: $musgo-texto;   // cor dos itens do menu
+$navbar-hl: $musgo;         // cor do item ativo e do hover
+
+$footer-bg: $salvia;
+$footer-fg: $musgo-suave;
+
+
+// 4. CÓDIGO R --------------------------------------------------
+
+$code-bg:    $salvia-escura;
+$code-color: $musgo-texto;
+
+
+// Caixas de destaque (callouts) na cor do site
+$callout-color-note: $musgo;
+
+
+// 5. FORMAS ----------------------------------------------------
+
+$enable-shadows: false;     // sem sombras (minimalista)
+$border-radius:  4px;       // cantos levemente arredondados
+
+
+/*-- scss:rules --*/
+
+// Linha fina embaixo do menu
+.navbar {
+  border-bottom: 1px solid $linha;
+}
+
+// Botões da página Sobre: contorno musgo, preenchem ao passar o mouse
+.about-link {
+  color: $musgo !important;
+  border-color: $musgo !important;
+  &:hover {
+    background-color: $musgo;
+    color: $salvia !important;
+  }
+}
+
+// Rodapé: linha divisória e ícones um pouco maiores
+.nav-footer {
+  border-top: 1px solid $linha;
+  .nav-footer-center .nav-link {
+    font-size: 1.1rem;
+    padding: 0 0.4rem;
+  }
+  a:hover { color: $musgo; }
+}
+
+// Blocos de código com borda suave
+div.sourceCode, pre {
+  border: 1px solid $linha;
+}
+
+// Cor da seleção de texto
+::selection {
+  background: rgba($musgo, 0.2);
+}
+
+// Listas de Aulas e Apps (sem data nem imagem): usam a largura toda
+#listing-lista-aulas .quarto-post .metadata,
+#listing-lista-apps .quarto-post .metadata {
+  display: none;
+}

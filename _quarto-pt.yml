@@ -1,0 +1,21 @@
+# Perfil PORTUGUÊS: configurações que valem só para a versão em português
+lang: pt
+
+website:
+  page-footer:
+    left: "© 2026 Alex Crisp"
+    right: "Feito com [Quarto](https://quarto.org){target=_blank}"
+  navbar:
+    left:                      # itens à esquerda (depois do título)
+      - href: index.qmd
+        text: Sobre
+      - href: aulas.qmd
+        text: Aulas
+      - href: apps.qmd
+        text: Aplicativos
+      - href: blog.qmd
+        text: Blog
+      - href: livro.qmd
+        text: Livro
+      - href: cv.qmd
+        text: CV

@@ -1,0 +1,9 @@
+---
+title: "Blog"
+---
+
+::: {.callout-note appearance="simple" icon=false}
+## <i class="bi bi-cone-striped"></i> Under construction
+
+Coming soon: writing on physical activity, nutrition, health and statistics with R.
+:::

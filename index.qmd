@@ -31,7 +31,7 @@ about:
 
 Sou pesquisador nas áreas de atividade física, ciências da reabilitação, nutrição e saúde pública.
 
-Meus interesses de pesquisa envolvem análise de dados composicionais, ambiente para a prática de atividade física e análise de inquéritos com amostragem complexa.
+Meus interesses de pesquisa envolvem análise de dados composicionais, processamento de dados de acelerometria, testes funcionais do movimento humano, avaliação do ambiente (atividade física e alimentação) e análise de inquéritos com amostragem complexa.
 
 Este site reúne aulas, materiais didáticos e textos sobre ciência para divulgar meu trabalho como pesquisador.
 

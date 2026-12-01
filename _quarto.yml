@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs   # o GitHub Pages publica esta pasta
+  resources:
+    - .nojekyll        # copia este arquivo para docs/ a cada renderização
 
 profile:
   default: pt        # sem perfil indicado, usa o _quarto-pt.yml (menu em português)

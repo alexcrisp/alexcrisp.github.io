@@ -40,6 +40,8 @@ Este site reúne aulas, materiais didáticos e textos sobre ciência para divulg
 - Epidemiologia da atividade física
 - Nutrição e saúde
 - Ciências da Reabilitação
+- Acelerometria
+- Testes funcionais do movimento humano
 - Estatística aplicada com R
 
 ## Formação

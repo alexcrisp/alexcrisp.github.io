@@ -40,6 +40,8 @@ This site brings together courses, teaching materials and writing about science 
 - Physical activity epidemiology
 - Nutrition and health
 - Rehabilitation sciences
+- Accelerometry
+- Functional tests of human movement
 - Applied statistics with R
 
 ## Education

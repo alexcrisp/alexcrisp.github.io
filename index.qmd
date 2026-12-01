@@ -1,6 +1,6 @@
 ---
 title: "Alex Crisp"
-subtitle: "Pesquisador em epidemiologia da atividade física, nutrição e saúde"
+subtitle: "Pesquisador em epidemiologia da atividade física e saúde"
 image: images/foto.jpeg            # foto da página e do compartilhamento
 
 about:

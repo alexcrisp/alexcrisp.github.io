@@ -1,6 +1,6 @@
 ---
 title: "Alex Crisp"
-subtitle: "Pesquisador em epidemiologia da atividade física e saúde"
+subtitle: "Pesquisador em epidemiologia da atividade física e saúde<br>Programa de Pós-Graduação em Ciências da Reabilitação (UEL/UNOPAR)"
 image: images/foto.jpeg            # foto da página e do compartilhamento
 
 about:

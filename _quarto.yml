@@ -1,5 +1,6 @@
 project:
   type: website
+  output-dir: docs   # o GitHub Pages publica esta pasta
 
 profile:
   default: pt        # sem perfil indicado, usa o _quarto-pt.yml (menu em português)

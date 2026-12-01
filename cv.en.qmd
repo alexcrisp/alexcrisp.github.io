@@ -2,4 +2,8 @@
 title: "CV"
 ---
 
-Placeholder page for the CV.
+::: {.callout-note appearance="simple" icon=false}
+## <i class="bi bi-cone-striped"></i> Under construction
+
+The full CV is coming soon. Meanwhile, see my [ORCID profile](https://orcid.org/0000-0003-4683-9576).
+:::

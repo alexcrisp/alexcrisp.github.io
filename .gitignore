@@ -1,0 +1,15 @@
+# Arquivos internos do Quarto (são recriados a cada renderização)
+.quarto/
+/_site/
+/.luarc.json
+
+# Arquivos do macOS
+.DS_Store
+
+# Rascunhos e arquivos antigos
+*.rtf
+
+# R
+.Rhistory
+.RData
+.Rproj.user/

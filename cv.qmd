@@ -2,4 +2,8 @@
 title: "CV"
 ---
 
-Página provisória do currículo.
+::: {.callout-note appearance="simple" icon=false}
+## <i class="bi bi-cone-striped"></i> Página em construção
+
+Em breve, o currículo completo. Enquanto isso, veja meu [Currículo Lattes](http://lattes.cnpq.br/1187580727139009).
+:::
